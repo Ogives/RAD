@@ -34,6 +34,10 @@ In **§§ 1–7**, the optimal Gaussian projection gets the initial width accele
 
 Look at **Table 4** before reading the explanation. Adding a quadratic phase or changing the second shape alone makes the Gaussian prediction worse. Together they cut the error by almost an order of magnitude. **§§ 14–22** take the method into stratified water.
 
+**Try the wave-packet experiment** · [Run the example](./examples/nls/README.md) · [Read the Python script](./examples/nls/demo.py)
+
+Give the probe a quadratic phase. How much of that motion should you subtract from the second input? Run both packets from Table 4, try a half correction, then change what the detector measures. Run `python demo.py` in `examples/nls/` with NumPy and SciPy. The script also checks the fixed Gaussian model against its analytic memory kernel.
+
 ### I · Which past emissions still move the crest?
 
 In **Fig. 1**, a wave retains 99.93% of its height over 804 m. Its upper lobe leads at the crest and trails at the shoulders.
@@ -70,6 +74,9 @@ The companion wave-generation study (Paper I, Ref. [6]) takes Gardner–Q into a
 
 ## Copyright and citation
 
+The [NLS teaching example](./examples/nls/) is available under the [MIT License](./examples/nls/LICENSE). This permission covers the code and documentation inside that directory only.
+
+**Manuscripts and supplements**  
 Copyright © 2026 Longyuan Zhang. All rights reserved.
 
 The manuscripts and supplementary materials in this
