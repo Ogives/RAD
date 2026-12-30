@@ -26,6 +26,14 @@ flowchart TD
     W -->|Feedback| S
     B -->|Outside the pair| C["Cancel the wake"]
     B -->|Between the pulses| D["Balance the stress"]
+
+    classDef tutorial fill:#2E66C0,stroke:#3771CC,stroke-width:2px,color:#FFFFFF
+    classDef paper fill:#DFECFF,stroke:#3676CE,stroke-width:1.5px,color:#103E78
+    classDef mechanism fill:#F3F8FF,stroke:#638CC2,stroke-width:1px,color:#19395D
+    class T tutorial
+    class A,B paper
+    class S,W,C,D mechanism
+    linkStyle default stroke:#5B7FA8,stroke-width:1.5px
 ```
 
 ### Tutorial · What has the shape already decided?
@@ -37,7 +45,8 @@ Look at **Table 4** before reading the explanation. Adding a quadratic phase or 
 **Try the wave-packet experiment** · [Run the example](./examples/nls/README.md) · [Read the Python script](./examples/nls/demo.py)
 
 Give the probe a quadratic phase. How much of that motion should you subtract from the second input? Run both packets from Table 4, try a half correction, then change what the detector measures. Run `python demo.py` in `examples/nls/` with NumPy and SciPy. The script also checks the fixed Gaussian model against its analytic memory kernel.
-(The public example covers selected NLS calculations from the tutorial. The research data and codes referred to in Papers I and II are separate from this repository.)
+
+*The public example covers selected NLS calculations from the tutorial. The research data and codes referred to in Papers I and II are separate from this repository.*
 
 ### I · Which past emissions still move the crest?
 
