@@ -37,6 +37,7 @@ Look at **Table 4** before reading the explanation. Adding a quadratic phase or 
 **Try the wave-packet experiment** · [Run the example](./examples/nls/README.md) · [Read the Python script](./examples/nls/demo.py)
 
 Give the probe a quadratic phase. How much of that motion should you subtract from the second input? Run both packets from Table 4, try a half correction, then change what the detector measures. Run `python demo.py` in `examples/nls/` with NumPy and SciPy. The script also checks the fixed Gaussian model against its analytic memory kernel.
+(The public example covers selected NLS calculations from the tutorial. The research data and codes referred to in Papers I and II are separate from this repository.)
 
 ### I · Which past emissions still move the crest?
 
